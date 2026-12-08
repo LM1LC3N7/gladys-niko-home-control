@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Niko (with its trademark notice)
@@ -49,6 +51,7 @@ the notes of the version's GitHub Release.
 - Feature names in French, English or Dutch; user documentation in English,
   French and Dutch.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-niko-home-control/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-niko-home-control/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-niko-home-control/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-niko-home-control/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-niko-home-control/releases/tag/v0.1.1
