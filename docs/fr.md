@@ -152,3 +152,5 @@ configuration. Un jeton expiré n'est pas utilisé ; le statut le dit.
 L'intégration ne parle qu'à votre contrôleur, sur votre réseau local, avec le
 jeton que vous lui donnez (gardé par Gladys comme un secret, jamais écrit dans
 les journaux). Niko propose la Hobby API pour un usage privé, non commercial.
+
+Niko et Niko Home Control ainsi que leurs logos sont des marques de Niko nv. Cette intégration est non officielle, sans lien avec Niko nv ni approuvée par Niko nv.

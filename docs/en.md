@@ -143,3 +143,5 @@ expired token is not used; the status says so.
 The integration only talks to your controller, on your local network, with
 the token you give it (kept by Gladys as a secret, never written in the logs).
 The Hobby API is offered by Niko for private, non-commercial use.
+
+Niko and Niko Home Control and their logos are trademarks of Niko nv. This integration is unofficial and is not affiliated with, endorsed or sponsored by Niko nv.

@@ -116,6 +116,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Niko and Niko Home Control are trademarks of Niko group nv; this
-project is not affiliated with Niko. The Hobby API is offered by Niko for
+Apache-2.0. Niko and Niko Home Control and their logos are trademarks of Niko nv. This integration is unofficial and is not affiliated with, endorsed or sponsored by Niko nv. The Hobby API is offered by Niko for
 private, non-commercial use.

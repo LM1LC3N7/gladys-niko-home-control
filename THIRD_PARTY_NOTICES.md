@@ -54,3 +54,5 @@ OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
   watchdog on the 30-second time event.
 - **@openhomekit/nhc2-hobby-api** (MIT, https://github.com/openhomekit/nhc2-hobby-api):
   evaluated as a dependency and not used (see TODO.md, Decisions).
+
+Niko and Niko Home Control and their logos are trademarks of Niko nv. This integration is unofficial and is not affiliated with, endorsed or sponsored by Niko nv.

@@ -106,6 +106,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the inline SVG in the header of https://www.niko.eu/en (white logo, dark card, northeast corner: hides only the wifi arcs of the drawing); owner Niko nv read in https://www.niko.eu/en/legal/terms-of-use-website (general website IP clause, no logo ban); 'Niko group nv' in the old mention was not found on the site.
 - **Not a duplicate** (checked 2026-10-16): no Niko service in the Gladys core
   (master 165e0d9, 39 services, `git grep -i niko` empty); no Niko entry in the
   store, on GitHub under the `gladys-assistant-integration` topic, or claimed
